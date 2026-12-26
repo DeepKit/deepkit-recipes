@@ -1,0 +1,14 @@
+# DeepKit (深工坊) 首批 5 款 Windows 便携版官方校验清单
+# 官网：https://deepkit.top  生成时间：2026-12-26T20:50:08+08:00
+# 校验命令（PowerShell）：Get-FileHash .\文件名.zip -Algorithm SHA256
+
+1333082429d0f391d4ae2888e30d330d7f9394582f20c8a5b56fdee44a5ac552  DueRun-1.0-personal-030556e-win64.zip
+# DueRun 准点办 | 7.19 MB | https://deepkit.top/downloads/DueRun-1.0-personal-030556e-win64.zip
+778b315dff73ef439f74c2de178c161551b4385bdf67f14b2217b44dd3a15005  deepWebGW-portable-2026.12.26-line8-v3.zip
+# deepWebGW 轮渡 | 12.15 MB | https://deepkit.top/downloads/deepWebGW-portable-2026.12.26-line8-v3.zip
+d6a177e72655f8c922edfb0b8e7d632e3b4d916dc471e7cee2ca73d9fb26bf81  DeepPrism-portable-2026.12.26-line8-v3.zip
+# DeepPrism 深比 | 4.49 MB | https://deepkit.top/downloads/DeepPrism-portable-2026.12.26-line8-v3.zip
+497b2eafc6a8a0d98ba09d6706722e516c01af55fde656cc4bad868244585306  PrintEmo-1.4.2-win64-portable.zip
+# PrintEmo 打印易 | 5.10 MB | https://deepkit.top/downloads/PrintEmo-1.4.2-win64-portable.zip
+13aad8f3676176247cb5e2ce29d17bb8b4a7ae104f095877c74b15288d70708c  hj-portable-2026.12.26-line10-v2.zip
+# 唤金 | 4.67 MB | https://deepkit.top/downloads/hj-portable-2026.12.26-line10-v2.zip
